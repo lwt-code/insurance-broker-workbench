@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "latestVersion": "2.7.3",
+  "publishedAt": "2026-07-17T11:34:00+08:00",
+  "mandatory": false,
+  "notes": [
+    "新手引导去掉旧台账恢复步骤，首次使用更简洁",
+    "番茄钟专注浮层现在会跟随工作台主题切换",
+    "朋友圈创作改为左上角紧凑主题开关，与其他页面保持一致",
+    "优化朋友圈灵感池、文案池和发布排期的使用体验"
+  ],
+  "downloads": {
+    "darwin": "https://t3.znas.cn/ClXAwe227aa",
+    "win32": ""
+  },
+  "sha256": {
+    "darwin": "cab01d0bf8634c8298b6f421f1bc76cb235fd5006d3f9bc4defa6794944b628d",
+    "win32": ""
+  }
+}
