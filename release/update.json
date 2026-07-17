@@ -11,10 +11,10 @@
   ],
   "downloads": {
     "darwin": "https://t3.znas.cn/ClXAwe227aa",
-    "win32": ""
+    "win32": "https://github.com/lwt-code/insurance-broker-workbench/releases/download/v2.7.3/Setup.2.7.3.exe"
   },
   "sha256": {
     "darwin": "cab01d0bf8634c8298b6f421f1bc76cb235fd5006d3f9bc4defa6794944b628d",
-    "win32": ""
+    "win32": "90eed6a0e3786b47aff47ebacdb6b91154d8c03879e3218958f1d3d053fcbfe7"
   }
 }
