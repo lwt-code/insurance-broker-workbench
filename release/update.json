@@ -1,21 +1,22 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "2.8.0",
-  "publishedAt": "2026-07-17T14:18:58+08:00",
+  "latestVersion": "2.8.2",
+  "publishedAt": "2026-07-17T15:09:38Z",
   "mandatory": false,
   "notes": [
-    "番茄钟可收起为紧凑进度条，减少工作时的界面遮挡",
-    "提前结束会直接结束本轮，并把实际用时记入今日总结",
-    "从今日待办开始专注时，可以选择 15、25 或 45 分钟",
-    "页面与模块切换加入更柔和的过渡动效",
-    "Windows 从本版起支持安全备份、后台下载和确认重启安装"
+    "新手引导改为清晰的大白话操作教程，并移除旧台账恢复和薪酬对账步骤",
+    "番茄钟完成后播放叮咚提示音，并保留紧凑进度条和今日总结",
+    "工作台显示初始化名称，支持选择或上传本机头像",
+    "修复跨模块切换时短暂闪回默认主题和小界面侧栏断层",
+    "精简左侧入口与日程内容创作，只保留仍在联动的朋友圈功能",
+    "Windows 支持从极空间后台下载、校验完整安装包并确认重启安装"
   ],
   "downloads": {
-    "darwin": "https://github.com/lwt-code/insurance-broker-workbench/releases/download/v2.8.0/-2.8.0-arm64.dmg",
-    "win32": "https://github.com/lwt-code/insurance-broker-workbench/releases/download/v2.8.0/insurance-broker-workbench-setup-2.8.0.exe"
+    "darwin": "https://t3.znas.cn/QoW8ptPEME3",
+    "win32": "https://t3.znas.cn/B1VUqqBjDP1"
   },
   "sha256": {
-    "darwin": "056e1c190b0f07a520e8d89d64b114c12a652b6911611eb69dd1e4fedea017b1",
-    "win32": "03eefe33ac0189a9bf2964805fb1d55150cedd7ebc78d80d6afdaf391224b09f"
+    "darwin": "416efbbe2a46fb1933582cd01291dd52e96961977a6bae541f509e4e8fa8efd0",
+    "win32": "912158e9294ab996f85fe78cc31daf65e491ef8c0e48b58de7bc0c124e513c1e"
   }
 }
