@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "latestVersion": "2.8.4",
-  "publishedAt": "2026-07-25T04:13:51Z",
+  "publishedAt": "2026-07-25T05:38:49Z",
   "mandatory": false,
   "notes": [
     "客户跟进可以直接从已成交客户中选择，不必重复新建客户资料",
@@ -15,9 +15,9 @@
   ],
   "downloads": {
     "darwin": "https://github.com/lwt-code/insurance-broker-workbench/releases/tag/v2.8.4",
-    "darwinArm64": "https://github.com/lwt-code/insurance-broker-workbench/releases/download/v2.8.4/insurance-broker-workbench-2.8.4-mac-arm64.dmg",
-    "darwinX64": "https://github.com/lwt-code/insurance-broker-workbench/releases/download/v2.8.4/insurance-broker-workbench-2.8.4-mac-x64.dmg",
-    "win32": "https://github.com/lwt-code/insurance-broker-workbench/releases/download/v2.8.4/insurance-broker-workbench-setup-2.8.4.exe"
+    "darwinArm64": "https://t3.znas.cn/NYHvZbPUtm",
+    "darwinX64": "https://t3.znas.cn/AjugsQ8Dqd7",
+    "win32": "https://t3.znas.cn/aQtVq0My64e"
   },
   "sha256": {
     "darwin": "",
