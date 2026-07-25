@@ -1,22 +1,28 @@
 {
-  "schemaVersion": 1,
-  "latestVersion": "2.8.3",
-  "publishedAt": "2026-07-21T14:02:02Z",
+  "schemaVersion": 2,
+  "latestVersion": "2.8.4",
+  "publishedAt": "2026-07-25T04:13:51Z",
   "mandatory": false,
   "notes": [
-    "新增开放计时，可从 00:00 正向累计，支持暂停、继续和手动结束",
-    "新增本周时间足迹，可按时间地图或清单回看每天各时段做过什么",
-    "保留 15、25、45 分钟倒数专注，并准确记录暂停后形成的多个时间段",
-    "客户管理顶部只保留新建客户，操作与撤销移动到客户总览区域",
-    "客户资料文件柜明确使用本机工作台数据目录，不再误写为 NAS",
-    "修复专业蓝图和私享顾问主题下 30 天内续费卡文字不可见的问题"
+    "客户跟进可以直接从已成交客户中选择，不必重复新建客户资料",
+    "续费雷达新增保单资料核对，集中列出资料仍不完整的客户",
+    "续保替换按客户、被保险人集合、产品族、保单号和生效日期等硬性条件判断",
+    "多个旧保单候选或条件不足时进入疑似续保并默认跳过",
+    "已续保替换的旧保单不再计入有效保单、保费、续保提醒和资料缺失统计",
+    "月度目标、统计、佣金复核和趋势图统一采用上月 26 日至本月 25 日的考核口径",
+    "朋友圈新增 AI 创作台、专家讨论、写作风格和本地语料支持",
+    "Mac 从 2.8.4 起会按 Apple 或 Intel 芯片选择对应下载地址"
   ],
   "downloads": {
-    "darwin": "https://t3.znas.cn/UuUxU07u1E3",
-    "win32": "https://t3.znas.cn/nuYvPaJFYN1"
+    "darwin": "https://github.com/lwt-code/insurance-broker-workbench/releases/tag/v2.8.4",
+    "darwinArm64": "https://github.com/lwt-code/insurance-broker-workbench/releases/download/v2.8.4/insurance-broker-workbench-2.8.4-mac-arm64.dmg",
+    "darwinX64": "https://github.com/lwt-code/insurance-broker-workbench/releases/download/v2.8.4/insurance-broker-workbench-2.8.4-mac-x64.dmg",
+    "win32": "https://github.com/lwt-code/insurance-broker-workbench/releases/download/v2.8.4/insurance-broker-workbench-setup-2.8.4.exe"
   },
   "sha256": {
-    "darwin": "406f886b4ae91099b21ec409c89736cfb6b225460211ba8a51dd9f8f61813644",
-    "win32": "16a98cae3074e7acdcb6810d36eb3dc0bb70bff733876b03cf54b6acf1974cd1"
+    "darwin": "",
+    "darwinArm64": "621fb042595a54bca54922faebe0b084b0e3782e1d6f97aa1509abb8b32cfabb",
+    "darwinX64": "e9b03f22eae6a316649291fe8f38a8702004c25b7e0c1e938e3478fd24d2d4d4",
+    "win32": "77e70f97fa5ba8af878eaad04fc5c0c615cfca5720a21eb9e3015e4c6bd5d478"
   }
 }
