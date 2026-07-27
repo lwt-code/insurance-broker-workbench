@@ -1,28 +1,27 @@
 {
   "schemaVersion": 2,
-  "latestVersion": "2.8.4",
-  "publishedAt": "2026-07-25T05:38:49Z",
+  "latestVersion": "2.8.5",
+  "publishedAt": "2026-07-27T09:39:21Z",
   "mandatory": false,
   "notes": [
-    "客户跟进可以直接从已成交客户中选择，不必重复新建客户资料",
-    "续费雷达新增保单资料核对，集中列出资料仍不完整的客户",
-    "续保替换按客户、被保险人集合、产品族、保单号和生效日期等硬性条件判断",
-    "多个旧保单候选或条件不足时进入疑似续保并默认跳过",
-    "已续保替换的旧保单不再计入有效保单、保费、续保提醒和资料缺失统计",
-    "月度目标、统计、佣金复核和趋势图统一采用上月 26 日至本月 25 日的考核口径",
-    "朋友圈新增 AI 创作台、专家讨论、写作风格和本地语料支持",
-    "Mac 从 2.8.4 起会按 Apple 或 Intel 芯片选择对应下载地址"
+    "新增独立重疾险报价表，实时展示基础保费、每项可选责任增加金额和当前总保费",
+    "重疾险客户版新增通俗解释、适合情况和注意事项，并过滤内部费率来源与核价备注",
+    "临时客户也可以生成方案和重疾险报价表，正式客户归属隔离保持不变",
+    "清理计划书中的内部费率来源、组合核价说明等不适合客户阅读的文字",
+    "移除未开放使用的明亚自动化接口与目录，保留手动 Excel 导入",
+    "服务端完成首批模块拆分，并补齐路由、权限和桌面打包回归检查",
+    "Windows 修复桌面快捷方式，中文名称继续使用品牌图标并指向英文主程序"
   ],
   "downloads": {
-    "darwin": "https://github.com/lwt-code/insurance-broker-workbench/releases/tag/v2.8.4",
-    "darwinArm64": "https://t3.znas.cn/NYHvZbPUtm",
-    "darwinX64": "https://t3.znas.cn/AjugsQ8Dqd7",
-    "win32": "https://t3.znas.cn/aQtVq0My64e"
+    "darwin": "https://github.com/lwt-code/insurance-broker-workbench/releases/tag/v2.8.5",
+    "darwinArm64": "https://t3.znas.cn/zSLDJE2XMs6",
+    "darwinX64": "https://t3.znas.cn/XC7032cYlrh",
+    "win32": "https://t3.znas.cn/4at1Z7lunSc"
   },
   "sha256": {
     "darwin": "",
-    "darwinArm64": "621fb042595a54bca54922faebe0b084b0e3782e1d6f97aa1509abb8b32cfabb",
-    "darwinX64": "e9b03f22eae6a316649291fe8f38a8702004c25b7e0c1e938e3478fd24d2d4d4",
-    "win32": "77e70f97fa5ba8af878eaad04fc5c0c615cfca5720a21eb9e3015e4c6bd5d478"
+    "darwinArm64": "21b092426f95348a430d91e9abcc6effb717fb42e7f0d4902e6ae4f6139d858c",
+    "darwinX64": "a1e1df9122b2b4b405b8c27925316c1fe933ba7a758d7aafd4f6c50b14ca308f",
+    "win32": "47bbefc4eac355e9e93d272e7a536ed9416f19ba3ecef43440888153fc24342e"
   }
 }
