@@ -1,27 +1,28 @@
 {
   "schemaVersion": 2,
-  "latestVersion": "2.8.5",
-  "publishedAt": "2026-07-27T09:39:21Z",
+  "latestVersion": "2.8.6",
+  "publishedAt": "2026-07-29T09:34:58Z",
   "mandatory": false,
   "notes": [
-    "新增独立重疾险报价表，实时展示基础保费、每项可选责任增加金额和当前总保费",
-    "重疾险客户版新增通俗解释、适合情况和注意事项，并过滤内部费率来源与核价备注",
-    "临时客户也可以生成方案和重疾险报价表，正式客户归属隔离保持不变",
-    "清理计划书中的内部费率来源、组合核价说明等不适合客户阅读的文字",
-    "移除未开放使用的明亚自动化接口与目录，保留手动 Excel 导入",
-    "服务端完成首批模块拆分，并补齐路由、权限和桌面打包回归检查",
-    "Windows 修复桌面快捷方式，中文名称继续使用品牌图标并指向英文主程序"
+    "业绩与佣金统一按交单日期归属考核月，月度复核同时展示预估业绩和预估佣金",
+    "互联网产品业绩改为保费乘以业绩系数，并支持逐单无差异确认、险种手动调整和附加险产品归属",
+    "小玩童 7 号和 8 号按保费自动识别版本；存在价格歧义时保留人工确认",
+    "客户贡献排行新增保费、佣金和单数三个维度，规则命中检查支持手动归属产品",
+    "客户保单页新增未来 12 个月缴费柱状图，柱顶显示金额并可展开查看每月保单明细",
+    "升级不再重复带入演示灵感、待发朋友圈和排期内容，并清理已经混入的演示数据",
+    "Windows 与 Mac 统一使用“保险经纪人工作台”名称，升级时不再与旧版并排安装",
+    "Windows 安装器会重建旧桌面快捷方式，并正确显示工作台品牌图标"
   ],
   "downloads": {
-    "darwin": "https://github.com/lwt-code/insurance-broker-workbench/releases/tag/v2.8.5",
-    "darwinArm64": "https://t3.znas.cn/zSLDJE2XMs6",
-    "darwinX64": "https://t3.znas.cn/XC7032cYlrh",
-    "win32": "https://t3.znas.cn/4at1Z7lunSc"
+    "darwin": "https://github.com/lwt-code/insurance-broker-workbench/releases/tag/v2.8.6",
+    "darwinArm64": "https://t3.znas.cn/PmlERHKwAFk",
+    "darwinX64": "https://t3.znas.cn/HSgjYI4WR3i",
+    "win32": "https://t3.znas.cn/N3dig1Ifeuk"
   },
   "sha256": {
     "darwin": "",
-    "darwinArm64": "21b092426f95348a430d91e9abcc6effb717fb42e7f0d4902e6ae4f6139d858c",
-    "darwinX64": "a1e1df9122b2b4b405b8c27925316c1fe933ba7a758d7aafd4f6c50b14ca308f",
-    "win32": "47bbefc4eac355e9e93d272e7a536ed9416f19ba3ecef43440888153fc24342e"
+    "darwinArm64": "b7228d226d95c77b331c116a022a626ae9a5c3d29030b2ce3b776b30568dc876",
+    "darwinX64": "f53b2b7e3f041c11ead9f8ef579441951d3e4b4aeaa59bed99e393f141d5c4a0",
+    "win32": "fed417e327d3179608e91b2a136d338e5a23bfb973e1aa28e4becdf44a2cf5ab"
   }
 }
