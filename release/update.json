@@ -1,28 +1,24 @@
 {
   "schemaVersion": 2,
-  "latestVersion": "2.8.6",
-  "publishedAt": "2026-07-29T09:34:58Z",
+  "latestVersion": "2.8.9",
+  "publishedAt": "2026-08-15T04:30:00Z",
   "mandatory": false,
   "notes": [
-    "业绩与佣金统一按交单日期归属考核月，月度复核同时展示预估业绩和预估佣金",
-    "互联网产品业绩改为保费乘以业绩系数，并支持逐单无差异确认、险种手动调整和附加险产品归属",
-    "小玩童 7 号和 8 号按保费自动识别版本；存在价格歧义时保留人工确认",
-    "客户贡献排行新增保费、佣金和单数三个维度，规则命中检查支持手动归属产品",
-    "客户保单页新增未来 12 个月缴费柱状图，柱顶显示金额并可展开查看每月保单明细",
-    "升级不再重复带入演示灵感、待发朋友圈和排期内容，并清理已经混入的演示数据",
-    "Windows 与 Mac 统一使用“保险经纪人工作台”名称，升级时不再与旧版并排安装",
-    "Windows 安装器会重建旧桌面快捷方式，并正确显示工作台品牌图标"
+    "客户管理的概览改为独立备注卡片，可按类别、标题和内容逐条归档",
+    "新增独立理赔服务模块，集中管理理赔案件、服务记录与结案赔付",
+    "日程客户卡支持直接编辑，避免误删后重建",
+    "新安装工作台提供 60 天试用期"
   ],
   "downloads": {
-    "darwin": "https://github.com/lwt-code/insurance-broker-workbench/releases/tag/v2.8.6",
-    "darwinArm64": "https://t3.znas.cn/PmlERHKwAFk",
-    "darwinX64": "https://t3.znas.cn/HSgjYI4WR3i",
-    "win32": "https://t3.znas.cn/N3dig1Ifeuk"
+    "darwin": "https://t3.znas.cn/FXlGpYm8etc",
+    "darwinArm64": "https://t3.znas.cn/FXlGpYm8etc",
+    "darwinX64": "https://t3.znas.cn/NE2JGvf62G4",
+    "win32": "https://t3.znas.cn/HFCpIX0RlLl"
   },
   "sha256": {
-    "darwin": "",
-    "darwinArm64": "b7228d226d95c77b331c116a022a626ae9a5c3d29030b2ce3b776b30568dc876",
-    "darwinX64": "f53b2b7e3f041c11ead9f8ef579441951d3e4b4aeaa59bed99e393f141d5c4a0",
-    "win32": "fed417e327d3179608e91b2a136d338e5a23bfb973e1aa28e4becdf44a2cf5ab"
+    "darwin": "c7e03c2cc3d15cd7f9ceb1bd785e326b1e42bc32d3aedbfb1593617e0c6d329e",
+    "darwinArm64": "c7e03c2cc3d15cd7f9ceb1bd785e326b1e42bc32d3aedbfb1593617e0c6d329e",
+    "darwinX64": "66aa63bef69557da7beaeaa53b1223a64febdf5b8a53d5b3143a79d0f4fc9f57",
+    "win32": "ec6a06c730b9dfacccd5953228b194167f2b513c3bcac4e2cbc48570b9cffa09"
   }
 }
